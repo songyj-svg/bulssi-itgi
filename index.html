@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>불씨 잇기 제안</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="2027 제주들불축제 전국 아이디어 공모 제안 「불씨 잇기」 — 행사장의 진짜 불씨가 새별오름을 깨우고 새 풀로 돋아나는 참여형 미디어아트">
+<meta name="theme-color" content="#16110d">
+<meta property="og:type" content="website">
+<meta property="og:title" content="「불씨 잇기」 2027 제주들불축제 아이디어 제안">
+<meta property="og:description" content="행사장의 진짜 불씨가 새별오름을 깨우고 새 풀로 돋아나는 참여형 미디어아트">
+<meta property="og:image" content="https://songyj-svg.github.io/bulssi-itgi/img/act3.jpg">
+<meta property="og:url" content="https://songyj-svg.github.io/bulssi-itgi/">
+<meta name="claude:search" content="2027 제주들불축제 아이디어 공모 제안 「불씨 잇기」를 보여 주는 몰입형 원페이지 사이트. 행사장 불씨 화로에서 새별오름 디지털 들불, 새 풀로 이어지는 네 장면을 큰 3D 시뮬레이션 이미지로 넘겨 보고, 화로를 눌러 불씨를 보내는 체험과 풍속 슬라이더를 써 볼 수 있다. 따뜻한 검정 바탕에 크림색 가는 세리프 타이포와 필름 그레인을 쓴 수상작풍 디자인. 축제 제안 마이크로사이트.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Noto+Serif+KR:wght@300;400;500&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root{color-scheme:dark;--bg:#16110d;--bg2:#1e1712;--cr:#f2dcbd;--cr2:rgba(242,220,189,.62);--cr3:rgba(242,220,189,.38);--line:rgba(242,220,189,.16);--em:#ff6b2c;--gr:#9ad8a6;
+  --serif:"Noto Serif KR","Nanum Myeongjo",serif;--it:"Instrument Serif","Times New Roman",serif;--sans:"Pretendard Variable",Pretendard,system-ui,-apple-system,"Malgun Gothic",sans-serif}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--cr);font:16px/1.6 var(--sans);overflow-x:clip;word-break:keep-all;-webkit-font-smoothing:antialiased}
+body::after{content:"";position:fixed;inset:0;z-index:40;pointer-events:none;background-image:var(--grain,none);opacity:.07}
+img,video,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+p{margin:0}
+h1,h2{font-family:var(--serif);font-weight:300;margin:0;letter-spacing:-.045em;line-height:1.02}
+.i{font-family:var(--it);font-style:italic;font-weight:400;letter-spacing:-.01em}
+.lab{font-size:13px;color:var(--cr3);letter-spacing:.01em}
+.pad{padding-inline:max(4vw,18px)}
+
+/* corner HUD */
+.hud{position:fixed;z-index:30;font-size:13px;color:var(--cr2);pointer-events:none}
+.hud a,.hud button{pointer-events:auto}
+.tl{top:18px;left:max(4vw,18px);font-family:var(--serif);font-size:17px;color:var(--cr);letter-spacing:-.02em}
+.tr{top:10px;right:max(4vw,18px);display:flex;gap:2px}
+.tr a{padding:10px 12px;border-radius:99px;transition:color .2s,background .2s}
+.tr a:hover,.tr a.on{color:var(--cr);background:rgba(242,220,189,.08)}
+.bl{bottom:18px;left:max(4vw,18px)}
+.br{bottom:16px;right:max(4vw,18px);display:flex;align-items:center;gap:10px}
+.br i{display:block;width:72px;height:1px;background:var(--line);position:relative}
+.br i b{position:absolute;inset:0 auto 0 0;width:0;background:var(--em)}
+.br span{font-family:var(--it);font-style:italic;font-size:17px;color:var(--cr);min-width:3ch;text-align:right}
+a:focus-visible,button:focus-visible,input:focus-visible,.bowl:focus-visible{outline:1px solid var(--em);outline-offset:3px}
+
+/* hero */
+.hero{position:relative;height:100svh;min-height:560px;overflow:hidden;isolation:isolate;display:grid;align-content:end;padding-bottom:clamp(64px,9vh,110px)}
+.hero .bg{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;max-width:none}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,#16110d99,#16110d00 28%,#16110d00 55%,#16110d 100%)}
+.hero h1{font-size:clamp(76px,15.5vw,240px);line-height:.86;letter-spacing:-.06em;margin:10px 0 22px -0.04em}
+.hero p.l{font-size:clamp(17px,1.5vw,21px);color:var(--cr2);max-width:30ch}
+.hrow{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap}
+.play{display:grid;place-items:center;width:112px;height:112px;border-radius:50%;border:1px solid var(--cr3);font-size:14px;color:var(--cr);transition:background .3s,border-color .3s;text-align:center;line-height:1.3}
+.play:hover{background:var(--em);border-color:var(--em);color:#1b0c04}
+
+/* statement */
+.stmt{padding-block:clamp(110px,18vh,200px);text-align:center}
+.stmt h2{font-size:clamp(36px,5.6vw,84px);line-height:1.18;max-width:15em;margin:0 auto}
+.pill{display:inline-block;width:1.9em;height:.92em;border-radius:99px;vertical-align:-.04em;object-fit:cover;margin:0 .06em}
+.pairs{display:flex;justify-content:center;flex-wrap:wrap;gap:12px 56px;margin-top:clamp(48px,7vh,80px)}
+.pairs div{font-size:15px;color:var(--cr2)}
+.pairs s{text-decoration:none;color:var(--cr3)}
+.pairs b{font-weight:500;color:var(--cr)}
+.pairs div::before{content:attr(data-y);display:block;font-family:var(--it);font-style:italic;font-size:15px;color:var(--cr3);margin-bottom:2px}
+
+/* sticky chapters */
+.chs{position:relative}
+.ch{position:sticky;top:0;height:100svh;min-height:600px;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);background:var(--bg);border-top:1px solid var(--line)}
+.ch:nth-child(even){grid-template-columns:minmax(0,1fr) minmax(0,1.5fr)}
+.ch:nth-child(even) .ph{order:2}
+.ph{position:relative;overflow:hidden}
+.ph img{width:100%;height:100%;object-fit:cover;max-width:none}
+.tx{display:flex;flex-direction:column;justify-content:space-between;padding:clamp(80px,12vh,120px) max(4vw,22px) clamp(40px,7vh,72px)}
+.no{font-family:var(--it);font-style:italic;font-size:clamp(80px,10vw,150px);line-height:.8;color:var(--em)}
+.ch.g .no{color:var(--gr)}
+.tx h2{font-size:clamp(38px,4.4vw,68px);margin-bottom:18px}
+.tx p{font-size:clamp(16px,1.25vw,18px);color:var(--cr2);max-width:26em}
+.tx .lab{margin-top:18px}
+.mini{display:flex;gap:3px;margin-top:22px;height:30px}
+.mini span{display:flex;align-items:center;padding:0 10px;font-size:12px;color:#1b0c04;border-radius:4px;white-space:nowrap;overflow:hidden}
+.pins .in{position:absolute;left:50%;top:50%;height:100%;aspect-ratio:16/9;transform:translate(-50%,-50%)}.pins span{position:absolute;transform:translate(-5px,-5px);display:flex;align-items:center;gap:8px;font-size:13px;color:#fff;white-space:nowrap;text-shadow:0 1px 8px #000}
+.pins span::before{content:"";width:10px;height:10px;flex:none;border-radius:50%;background:var(--em);box-shadow:0 0 0 5px rgba(255,107,44,.25)}
+.pins span.l{flex-direction:row-reverse;transform:translate(calc(-100% + 5px),-5px)}
+
+/* try */
+.sec{padding-block:clamp(96px,14vh,160px)}
+.head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:clamp(28px,5vh,48px)}
+.head h2{font-size:clamp(40px,5.4vw,84px)}
+.head p{color:var(--cr2);max-width:24em}
+.stage{display:grid;grid-template-columns:minmax(0,1fr) 230px;gap:clamp(20px,3vw,48px);align-items:center}
+.stage svg{width:100%;height:auto}
+.stage text{font-family:var(--sans);font-size:17px;fill:rgba(242,220,189,.55)}
+.side{display:grid;gap:28px;justify-items:start}
+.tap{width:132px;height:132px;border-radius:50%;border:1px solid var(--cr3);background:transparent;color:var(--cr);font:500 15px/1.35 var(--sans);cursor:pointer;transition:background .25s,border-color .25s,transform .15s}
+.tap:hover{background:var(--em);border-color:var(--em);color:#1b0c04}
+.tap:active{transform:scale(.96)}
+.big{font-family:var(--it);font-style:italic;font-size:clamp(48px,5vw,72px);line-height:1}
+.msg{font-size:14px;color:var(--cr2);min-height:3.2em}
+.reset{background:none;border:0;color:var(--cr3);font:13px var(--sans);cursor:pointer;padding:10px 0;text-decoration:underline;text-underline-offset:4px}
+.ridge{transition:opacity 1.4s}
+.grass{opacity:0;transition:opacity 2.2s}
+.fl{transform-box:fill-box;transform-origin:50% 100%;transition:transform .5s cubic-bezier(.2,.9,.3,1.4)}
+.flare .fl{transform:scale(1.8)}
+.ring{fill:none;transition:fill .3s}
+.flare .ring{fill:#ffd09a}
+.bowl{cursor:pointer;outline:none}
+.bowl:hover ellipse.rim{stroke:var(--em)}
+.burn .ridge{opacity:1!important;animation:fk 1.1s ease-in-out infinite alternate}
+.grow .ridge{opacity:0!important}
+.grow .grass{opacity:1}
+@keyframes fk{to{opacity:.7}}
+:root[data-tier="2"] .fl path{fill:url(#led)}
+:root[data-tier="3"] .fl{opacity:0}
+:root[data-tier="3"] #paths path{stroke-opacity:.1}
+
+/* wind */
+.wind{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:end}
+.read{font-family:var(--it);font-style:italic;font-size:clamp(120px,17vw,260px);line-height:.8;letter-spacing:-.03em}
+.read small{font-size:.22em;color:var(--cr2);margin-left:.1em}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:44px;background:transparent;margin:26px 0 6px;cursor:pointer}
+input[type=range]::-webkit-slider-runnable-track{height:1px;background:linear-gradient(90deg,var(--gr) 0 40%,#e9a73a 40% 70%,var(--em) 70%)}
+input[type=range]::-moz-range-track{height:1px;background:linear-gradient(90deg,var(--gr) 0 40%,#e9a73a 40% 70%,var(--em) 70%)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:22px;height:22px;border-radius:50%;background:var(--cr);margin-top:-11px}
+input[type=range]::-moz-range-thumb{width:22px;height:22px;border:0;border-radius:50%;background:var(--cr)}
+.ticks{display:flex;justify-content:space-between;font-family:var(--it);font-style:italic;font-size:15px;color:var(--cr3)}
+.tiers{list-style:none;margin:0;padding:0}
+.tiers li{display:grid;grid-template-columns:2.4em minmax(0,1fr) auto;gap:14px;align-items:baseline;padding:18px 0;border-top:1px solid var(--line);color:var(--cr3);transition:color .3s}
+.tiers li:last-child{border-bottom:1px solid var(--line)}
+.tiers li.on{color:var(--cr)}
+.tiers .i{font-size:22px}
+.tiers b{font-family:var(--serif);font-weight:400;font-size:clamp(20px,2vw,26px);letter-spacing:-.03em}
+.tiers span{font-size:14px;text-align:right}
+
+/* numbers */
+.nums{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:1px solid var(--line)}
+.nums div{padding:28px 18px 0 0}
+.nums b{display:block;font-family:var(--it);font-style:italic;font-weight:400;font-size:clamp(64px,7.5vw,118px);line-height:.9;letter-spacing:-.03em}
+.nums div:first-child b{color:var(--em)}
+.nums span{font-size:14px;color:var(--cr2)}
+
+/* film */
+.film video{width:100%;aspect-ratio:16/9;background:#000;border-radius:6px}
+.chap{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px}
+.chap button{min-height:44px;padding:0 16px;border-radius:99px;border:1px solid var(--line);background:none;color:var(--cr2);font:14px var(--sans);cursor:pointer;transition:all .2s}
+.chap button:hover{color:var(--cr);border-color:var(--cr3)}
+.chap .i{color:var(--cr3);margin-left:6px}
+
+/* closing */
+.end{position:relative;height:100svh;min-height:560px;overflow:hidden;isolation:isolate;display:grid;align-content:space-between;padding-block:clamp(90px,13vh,130px) 22px}
+.end img{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;max-width:none}
+.end::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,#16110d 0%,#16110d55 32%,#16110d00 60%,#16110dd0 100%)}
+.end h2{font-size:clamp(40px,6.2vw,100px);max-width:11em}
+.fine{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:12.5px;color:var(--cr2)}
+
+#amb{position:fixed;inset:0;z-index:20;pointer-events:none;width:100%;height:100%}
+
+@media(max-width:860px){
+  .tr a:not(.k){display:none}
+  .ch,.ch:nth-child(even){position:relative;height:auto;min-height:0;grid-template-columns:minmax(0,1fr)}
+  .ch:nth-child(even) .ph{order:0}
+  .ph{height:58svh}
+  .tx{padding:36px max(4vw,18px) 64px;gap:28px}
+  .no{font-size:72px}
+  .stage,.wind{grid-template-columns:minmax(0,1fr)}
+  .side{grid-template-columns:auto minmax(0,1fr);align-items:center}
+  .nums{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .nums div:last-child{grid-column:1/-1}
+  .bl{display:none}
+  .ph.pins{height:auto;aspect-ratio:16/9}
+  .pins span{font-size:10.5px;gap:5px;transform:translate(-3.5px,-3.5px)}
+  .pins span.l{transform:translate(calc(-100% + 3.5px),-3.5px)}
+  .pins span::before{width:7px;height:7px;box-shadow:0 0 0 3px rgba(255,107,44,.25)}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.fl,.ridge,.grass{transition:none}.burn .ridge{animation:none}}
+</style>
+</head>
+<body>
+<a class="hud tl" href="#top">불씨 잇기</a>
+<nav class="hud tr" id="nav" aria-label="섹션"><a href="#idea">제안</a><a href="#chapters">네 장면</a><a href="#try" class="k">체험</a><a href="#wind">바람</a><a href="#film" class="k">영상</a><a href="annex.pdf" class="k" target="_blank" rel="noopener">별지 PDF</a></nav>
+<p class="hud bl" id="where">2027 제주들불축제 아이디어 제안</p>
+<div class="hud br" aria-hidden="true"><span class="lab" style="font:13px var(--sans);color:var(--cr3)">불씨</span><i><b id="bar"></b></i><span id="pct">0%</span></div>
+<canvas id="amb" aria-hidden="true"></canvas>
+
+<main>
+<section class="hero pad" id="top" data-n="새별오름 · 제주">
+  <img class="bg" src="img/act3.jpg" alt="">
+  <video class="bg" id="hv" autoplay muted loop playsinline poster="img/act3.jpg" aria-hidden="true"><source src="media/hero.mp4" type="video/mp4"></video>
+  <p class="lab">2027 제주들불축제 전국 아이디어 공모 제안</p>
+  <h1>불씨 잇기</h1>
+  <div class="hrow">
+    <p class="l">행사장의 불씨가 새별오름의 들불이 되고, 새 풀로 돋기까지.</p>
+    <a class="play" href="#film">영상 보기<br><span class="i" style="font-size:16px">80″</span></a>
+  </div>
+</section>
+
+<section class="stmt pad" id="idea" data-n="제안">
+  <h2>관람객이 붙인 <img class="pill" src="img/closeup.jpg" alt="">불씨가 오름을 <img class="pill" src="img/act3.jpg" alt="">깨우고, 새 풀이 <img class="pill" src="img/grow.jpg" alt="">됩니다.</h2>
+  <div class="pairs">
+    <div data-y="관람객"><s>보는 불</s> → <b>잇는 불</b></div>
+    <div data-y="이야기"><s>타오르고 끝</s> → <b>새 풀까지</b></div>
+    <div data-y="강풍"><s>취소</s> → <b>형태 전환</b></div>
+    <div data-y="오름"><s>실제 불놓기</s> → <b>디지털 불만</b></div>
+  </div>
+</section>
+
+<div class="chs" id="chapters">
+  <section class="ch" data-n="I 불씨 마당">
+    <div class="ph"><img src="img/closeup.jpg" alt="불씨 기둥에 불씨봉을 대자 현무암 화로의 불꽃이 커지는 장면"></div>
+    <div class="tx"><span class="no">I</span><div><h2>불씨 받기</h2><p>정낭 돌기둥을 닮은 불씨 기둥에 LED 불씨봉을 대면, 현무암 화로의 진짜 불꽃이 커집니다.</p><p class="lab">행사장 · 화로 5기 · 별 모양 배치</p></div></div>
+  </section>
+  <section class="ch" data-n="II 불씨길">
+    <div class="ph pins"><div class="in" id="pins"><img src="img/paths.jpg" alt="다섯 화로에서 오름 기슭으로 이어지는 빛의 길"></div></div>
+    <div class="tx"><span class="no">II</span><div><h2>불씨 잇기</h2><p>빛 알갱이가 바닥 불씨길을 따라 오름 기슭까지 달려가, 능선의 불씨 게이지를 채웁니다.</p><p class="lab">바닥 LED · 다섯 갈래 · 엇갈리지 않는 배치</p></div></div>
+  </section>
+  <section class="ch" data-n="III 디지털 방애">
+    <div class="ph"><img src="img/act3.jpg" alt="다섯 불길이 정상에서 만나 새별오름 전체가 디지털 불로 타오르는 장면"></div>
+    <div class="tx"><span class="no">III</span><div><h2>들불 번지기</h2><p>다섯 능선이 차례로 깨어나 정상에서 만나고, 오름 전체가 타오릅니다. 화로의 불꽃도 함께 숨 쉽니다.</p>
+      <div class="mini" aria-label="디지털 방애 4막 12분"><span style="flex:2;background:#a8957f">마른 촐</span><span style="flex:3;background:#e98a4f">불씨</span><span style="flex:3;background:#ff6b2c">방애</span><span style="flex:4;background:#9ad8a6">새 촐</span></div>
+      <p class="lab">미디어파사드 · 4막 12분 · 참여 데이터 실시간 반영</p></div></div>
+  </section>
+  <section class="ch g" data-n="IV 새 촐">
+    <div class="ph"><img src="img/grow.jpg" alt="불이 지나간 오름에 초록 새순이 번지고 말이 풀을 뜯는 장면"></div>
+    <div class="tx"><span class="no">IV</span><div><h2>새 촐 돋기</h2><p>불이 지나간 자리에 참여한 수만큼 빛의 새순이 돋고, 정상에 새별이 뜹니다. 방애의 본뜻입니다.</p><p class="lab">불 → 재 → 새 풀 · 그대로 달집태우기로</p></div></div>
+  </section>
+</div>
+
+<section class="sec pad" id="try" data-n="체험">
+  <div class="head"><h2>직접 이어 보세요</h2><p>화로나 버튼을 누르면 불꽃이 커지고 빛이 오름으로 달려갑니다. 다섯 게이지가 차면 방애가 시작됩니다.</p></div>
+  <div class="stage">
+    <div id="mech">
+      <svg viewBox="0 0 1200 560" role="img" aria-label="불씨 화로 다섯 개에서 불씨길을 따라 새별오름 다섯 능선으로 빛이 이어지는 체험 그림">
+        <defs>
+          <linearGradient id="hill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2019"/><stop offset="1" stop-color="#16110d"/></linearGradient>
+          <radialGradient id="fire" cx=".5" cy="1" r="1"><stop offset="0" stop-color="#ff6b2c" stop-opacity=".95"/><stop offset=".45" stop-color="#ff8a46" stop-opacity=".5"/><stop offset="1" stop-color="#ffb070" stop-opacity="0"/></radialGradient>
+          <radialGradient id="grs" cx=".5" cy="1" r="1"><stop offset="0" stop-color="#7fcf92" stop-opacity=".9"/><stop offset=".5" stop-color="#9ee0ae" stop-opacity=".45"/><stop offset="1" stop-color="#b8f0c4" stop-opacity="0"/></radialGradient>
+          <radialGradient id="flm" cx=".5" cy=".85" r=".8"><stop offset="0" stop-color="#fff4cf"/><stop offset=".35" stop-color="#ffb86a"/><stop offset=".7" stop-color="#ff6b2c"/><stop offset="1" stop-color="#ff6b2c" stop-opacity="0"/></radialGradient>
+          <pattern id="led" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.6" fill="#ffb86a"/></pattern>
+          <clipPath id="hc"><path id="hp" d="M70,334 C190,330 246,264 298,224 C330,200 352,188 384,182 C424,174 444,156 474,150 C514,142 542,130 572,125 C592,120 610,120 630,125 C660,130 688,142 728,150 C758,156 778,174 818,182 C850,188 872,200 904,224 C956,264 1012,330 1130,334 Z"/></clipPath>
+        </defs>
+        <use href="#hp" fill="url(#hill)"/>
+        <g clip-path="url(#hc)" id="ridges"></g>
+        <use href="#hp" fill="none" stroke="#f2dcbd" stroke-opacity=".55" stroke-width="1.2"/>
+        <path d="M384,182 C430,220 440,280 450,334 M572,125 C590,200 598,260 600,334 M728,150 C760,210 752,280 750,334 M298,224 C300,260 300,300 300,334 M904,224 C900,260 900,300 900,334" stroke="#f2dcbd" stroke-opacity=".12" stroke-width="1" fill="none"/>
+        <line x1="0" y1="334" x2="1200" y2="334" stroke="#f2dcbd" stroke-opacity=".2"/>
+        <g id="gauges"></g>
+        <g id="paths" fill="none"></g>
+        <g id="pulses"></g>
+        <g id="bowls"></g>
+        <text x="600" y="92" text-anchor="middle">새별오름 · 다섯 능선</text>
+        <text x="300" y="470" text-anchor="end">불씨길</text>
+        <text x="600" y="552" text-anchor="middle">불씨 화로 다섯</text>
+      </svg>
+    </div>
+    <div class="side">
+      <button class="tap" id="tap" type="button">불씨봉<br>대기</button>
+      <div><p class="lab">오늘의 불씨 · 시연용 숫자</p><p class="big" id="count">12,480</p><p class="msg" id="msg" aria-live="polite">관람객들의 불씨가 능선을 채우는 중입니다.</p><button class="reset" id="reset" type="button">처음부터</button></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec pad" id="wind" data-n="바람 3단계" style="background:var(--bg2)">
+  <div class="head"><h2>바람이 불면,<br>형태를 바꿉니다</h2><p>3월 새별오름의 강풍에도 취소 대신 전환합니다. 풍속을 움직여 보세요. 위 체험도 함께 바뀝니다.</p></div>
+  <div class="wind">
+    <div><p class="read" aria-live="polite"><span id="wv">5</span><small>m/s</small></p>
+      <label class="lab" for="ws">순간풍속 · 기준은 예시, 관계기관 협의로 확정</label>
+      <input type="range" id="ws" min="0" max="20" step="1" value="5">
+      <div class="ticks"><span>0</span><span>8</span><span>14</span><span>20+</span></div></div>
+    <ol class="tiers" id="tiers">
+      <li class="on"><span class="i">I</span><b>들불</b><span>화로 점화 · 파사드 전체</span></li>
+      <li><span class="i">II</span><b>잔불</b><span>같은 화로를 LED 불꽃으로</span></li>
+      <li><span class="i">III</span><b>불씨 보관</b><span>쇼 순연 · 참여 기록 보존</span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec pad" id="numbers" data-n="숫자로 보기">
+  <div class="nums">
+    <div><b>0</b><span>오름에 놓는 실제 불</span></div>
+    <div><b>5</b><span>행사장 불씨 화로</span></div>
+    <div><b>12′</b><span>디지털 방애 4막</span></div>
+    <div><b>3</b><span>바람 대응 단계</span></div>
+    <div><b>2.1</b><span>억 원, 개략 추가 예산</span></div>
+  </div>
+</section>
+
+<section class="sec pad film" id="film" data-n="영상" style="padding-top:0">
+  <div class="head"><h2>80초 시뮬레이션</h2><p>제안자가 직접 만든 3D 시뮬레이션입니다. 실제 연출과 규모는 협의로 조정합니다.</p></div>
+  <video id="fv" controls preload="metadata" playsinline poster="img/title.jpg"><source src="media/film.mp4" type="video/mp4"></video>
+  <div class="chap" id="chap"></div>
+</section>
+
+<footer class="end pad" data-n="끝">
+  <img src="img/star.jpg" alt="">
+  <h2>내 불씨가 오름을 깨우고, 새 풀이 됩니다.</h2>
+  <div class="fine"><span>「불씨 잇기」 · 2027 제주들불축제 전국 아이디어 공모 제안 · <a href="annex.pdf" target="_blank" rel="noopener" style="text-decoration:underline;text-underline-offset:3px">세부 내용은 제안서 별지(PDF)</a></span><span>공모 응모자가 만든 제안 자료이며 제주시·제주들불축제의 공식 페이지가 아닙니다.</span></div>
+</footer>
+</main>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const NS="http://www.w3.org/2000/svg";
+const still=matchMedia("(prefers-reduced-motion: reduce)").matches;
+let tone=0,tw=0,tier=1;
+
+/* film grain, drawn once */
+{const c=document.createElement("canvas");c.width=c.height=160;const g=c.getContext("2d");const d=g.createImageData(160,160);
+ for(let i=0;i<d.data.length;i+=4){const v=Math.random()*255;d.data[i]=d.data[i+1]=d.data[i+2]=v;d.data[i+3]=255;}g.putImageData(d,0,0);
+ document.body.style.setProperty("--grain",`url(${c.toDataURL()})`);}
+
+/* film chapters */
+const CH=[["처음",0],["1막 마른 촐",5],["불씨 마당",14],["2막 불씨",26],["3막 방애",40],["4막 새 촐",54]];
+$("#chap").innerHTML=CH.map(([n,t])=>`<button type="button" data-t="${t}">${n}<span class="i">${Math.floor(t/60)}:${String(t%60).padStart(2,"0")}</span></button>`).join("");
+$("#chap").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const v=$("#fv");v.currentTime=+b.dataset.t;v.play().catch(()=>{});});
+
+/* layout pins: pixel positions in the 1920x1080 layout image */
+const PINS=[["새별오름 미디어파사드",960,400,""],["능선 기슭 불씨 게이지",1373,571,"l"],["불씨길 5갈래",1280,653,""],["불씨 화로 5기",1097,767,""],["관람 구역",700,960,""]];
+$("#pins").insertAdjacentHTML("beforeend",PINS.map(([n,x,y,d])=>`<span class="${d}" style="left:${(x/19.2).toFixed(2)}%;top:${(y/10.8).toFixed(2)}%">${n}</span>`).join(""));
+
+/* mechanism */
+const B=[[500,500,1.12],[440,430,.92],[600,396,.78],[760,430,.92],[700,500,1.12]];
+const FX=[300,450,600,750,900];
+const CR=[[330,196],[470,150],[600,123],[730,150],[870,196]];
+const D=["M500,500 C400,506 300,470 300,336","M440,430 C440,390 450,365 450,336","M600,396 C600,370 600,355 600,336","M760,430 C760,390 750,365 750,336","M700,500 C800,506 900,470 900,336"];
+$("#ridges").innerHTML=FX.map((x,i)=>{const [cx,cy]=CR[i];const e=`cx="${(x+cx)/2}" cy="338" rx="125" ry="${338-cy+30}"`;return `<ellipse class="ridge" id="rf${i}" ${e} fill="url(#fire)" opacity="0"/><ellipse class="grass" ${e} fill="url(#grs)"/>`;}).join("");
+$("#gauges").innerHTML=FX.map((x,i)=>`<line x1="${x-30}" y1="346" x2="${x+30}" y2="346" stroke="#f2dcbd" stroke-opacity=".25" stroke-width="3" stroke-linecap="round"/><line id="gf${i}" x1="${x-30}" y1="346" x2="${x-30}" y2="346" stroke="#ff6b2c" stroke-width="3" stroke-linecap="round"/>`).join("");
+$("#paths").innerHTML=D.map((d,i)=>`<path id="p${i}" d="${d}" stroke="#f2dcbd" stroke-opacity=".4" stroke-width="1.4" stroke-dasharray="1 7" stroke-linecap="round"/>`).join("");
+const flame=`<g class="fl"><path d="M0,-70 C14,-46 22,-30 18,-14 C15,-3 8,3 0,3 C-8,3 -15,-3 -18,-14 C-22,-30 -14,-46 0,-70 Z" fill="url(#flm)"/></g>`;
+$("#bowls").innerHTML=B.map(([x,y,s],i)=>`<g class="bowl" id="b${i}" data-k="${i}" tabindex="0" role="button" aria-label="화로 ${i+1}에 불씨 대기" transform="translate(${x},${y}) scale(${s})">
+ <ellipse rx="52" ry="14" fill="none" stroke="#f2dcbd" stroke-opacity=".2" stroke-dasharray="2 5"/>
+ <g transform="translate(0,-12)">${flame}</g>
+ <path d="M-31,-13 C-28,1 -17,10 0,10 C17,10 28,1 31,-13" fill="#16110d" stroke="#f2dcbd" stroke-opacity=".7" stroke-width="1.3"/>
+ <ellipse class="rim" cy="-13" rx="31" ry="7" fill="#16110d" stroke="#f2dcbd" stroke-opacity=".8" stroke-width="1.3"/>
+ <rect x="42" y="-44" width="10" height="50" fill="none" stroke="#f2dcbd" stroke-opacity=".6" stroke-width="1.2"/>
+ <circle class="ring" cx="47" cy="-30" r="4.5" stroke="#ffb86a" stroke-width="1.4"/></g>`).join("");
+
+const mech=$("#mech"),cnt=$("#count"),msg=$("#msg");
+const L0=[.42,.24,.56,.33,.28];
+let lv=[...L0],count=12480,phase="fill",pulses=[];
+const paths=D.map((_,i)=>$("#p"+i)),len=paths.map(p=>p.getTotalLength());
+const fmt=n=>n.toLocaleString("ko-KR");
+function draw(){lv.forEach((v,i)=>{$("#gf"+i).setAttribute("x2",(FX[i]-30+60*v).toFixed(1));if(phase==="fill")$("#rf"+i).style.opacity=(0.08+0.82*v**1.6).toFixed(3);});cnt.textContent=fmt(count);}
+const say=t=>{msg.textContent=t;};
+function spawn(k,big){const g=document.createElementNS(NS,"g");g.innerHTML=big?`<circle r="14" fill="#ff8a46" opacity=".3"/><circle r="5.5" fill="#fff1d6"/>`:`<circle r="3" fill="#ffc590" opacity=".85"/>`;$("#pulses").appendChild(g);
+  pulses.push({k,big,g,t0:performance.now(),dur:still?1:(big?1500:2300)});if(pulses.length===1)requestAnimationFrame(step);}
+function step(now){pulses=pulses.filter(p=>{const u=Math.min(1,(now-p.t0)/p.dur);const pt=paths[p.k].getPointAtLength(u*len[p.k]);p.g.setAttribute("transform",`translate(${pt.x.toFixed(1)},${pt.y.toFixed(1)})`);if(u>=1){p.g.remove();arrive(p.k,p.big);return false;}return true;});if(pulses.length)requestAnimationFrame(step);}
+function arrive(k,big){count++;if(phase!=="fill"){draw();return;}lv[k]=Math.min(1,lv[k]+(big?.15:.022));draw();
+  if(big)say(tier===3?"강풍으로 쇼는 순연, 방금 이은 불씨는 기록으로 보관됩니다.":lv[k]>=1?`${k+1}번 능선이 가득 찼습니다. 다른 능선도 채워 보세요.`:`${k+1}번 화로의 불씨가 능선에 닿았습니다.`);
+  if(lv.every(v=>v>=1)&&tier<3)burn();}
+function burn(){phase="burn";mech.classList.add("burn");say("다섯 능선이 모두 깨어났습니다. 디지털 방애가 시작됩니다.");
+  setTimeout(()=>{phase="grow";mech.classList.remove("burn");mech.classList.add("grow");say(`불이 지나간 자리에 새 풀이 돋습니다. 불씨 ${fmt(count)}개가 새순이 되었습니다.`);},still?600:4200);}
+function tap(k){if(k==null){let m=0;lv.forEach((v,i)=>{if(v<lv[m])m=i;});k=m;}
+  const b=$("#b"+k);b.classList.remove("flare");requestAnimationFrame(()=>{b.classList.add("flare");setTimeout(()=>b.classList.remove("flare"),900);});spawn(k,true);}
+$("#tap").addEventListener("click",()=>tap());
+$("#bowls").addEventListener("click",e=>{const g=e.target.closest(".bowl");if(g)tap(+g.dataset.k);});
+$("#bowls").addEventListener("keydown",e=>{const g=e.target.closest(".bowl");if(g&&(e.key==="Enter"||e.key===" ")){e.preventDefault();tap(+g.dataset.k);}});
+$("#reset").addEventListener("click",()=>{lv=[...L0];count=12480;phase="fill";mech.classList.remove("burn","grow");say("관람객들의 불씨가 능선을 채우는 중입니다.");draw();});
+draw();
+let amb=null;
+const crowdTick=()=>{if(phase==="fill"&&!document.hidden)spawn(Math.floor(Math.random()*5),false);};
+const mio=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting&&!still&&!amb)amb=setInterval(crowdTick,850);if(!e.isIntersecting&&amb){clearInterval(amb);amb=null;}});});
+mio.observe(mech);
+
+/* wind */
+const lis=[...document.querySelectorAll("#tiers li")];
+function wind(){const v=+$("#ws").value;tier=v<8?1:v<14?2:3;$("#wv").textContent=v>=20?"20+":v;lis.forEach((l,i)=>l.classList.toggle("on",i===tier-1));document.documentElement.dataset.tier=tier;}
+$("#ws").addEventListener("input",wind);wind();
+
+/* nav state, chapter label, ember gauge */
+const links=[...document.querySelectorAll("#nav a")],where=$("#where");
+const sio=new IntersectionObserver(es=>{es.forEach(e=>{if(!e.isIntersecting)return;const id=e.target.id||e.target.closest("[id]")?.id;links.forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+id));where.textContent=e.target.dataset.n||"";tone=e.target.classList.contains("g")||e.target.classList.contains("end")?1:0;});},{rootMargin:"-48% 0px -48% 0px"});
+document.querySelectorAll("[data-n]").forEach(s=>sio.observe(s));
+const bar=$("#bar"),pct=$("#pct");
+const onScroll=()=>{const h=document.documentElement.scrollHeight-innerHeight;const p=h>0?Math.round(scrollY/h*100):0;bar.style.width=p+"%";pct.textContent=p+"%";};
+addEventListener("scroll",onScroll,{passive:true});onScroll();
+if(still){const hv=$("#hv");hv.removeAttribute("autoplay");hv.pause();}
+/* ?at=id jumps straight to a section (used for review screenshots) */
+const at=new URLSearchParams(location.search).get("at");
+if(at==="all"){const st=document.createElement("style");st.textContent=".hero,.ch,.end{height:900px!important;min-height:0!important;position:relative!important}.hud,#amb{position:absolute!important}";document.head.appendChild(st);document.body.style.marginTop=-(+new URLSearchParams(location.search).get("oy")||0)+"px";}
+else if(at){document.documentElement.style.scrollBehavior="auto";const el=document.getElementById(at);if(el)scrollTo(0,el.getBoundingClientRect().top+scrollY+(+new URLSearchParams(location.search).get("dy")||0));}
+
+/* drifting embers */
+const cv=$("#amb"),cx=cv.getContext("2d");let E=[];
+function size(){const d=Math.min(devicePixelRatio||1,2);cv.width=innerWidth*d;cv.height=innerHeight*d;cx.setTransform(d,0,0,d,0,0);}
+const ro=new ResizeObserver(size);ro.observe(document.documentElement);size();
+const seed=()=>({x:Math.random()*innerWidth,y:innerHeight+Math.random()*innerHeight*.5,vy:.2+Math.random()*.55,ph:Math.random()*6.3,r:.5+Math.random()*1.4,a:.2+Math.random()*.45});
+for(let i=0;i<(innerWidth<700?14:28);i++){const e=seed();e.y=Math.random()*innerHeight;E.push(e);}
+function frame(t){if(!document.hidden){tw+=(tone-tw)*.03;const c=[255+(154-255)*tw,120+(216-120)*tw,50+(166-50)*tw].map(Math.round);
+  cx.clearRect(0,0,innerWidth,innerHeight);E.forEach((e,i)=>{e.y-=e.vy;e.x+=Math.sin(t/1500+e.ph)*.3;if(e.y<-20)E[i]=seed();const f=Math.min(1,(innerHeight-e.y)/220)*e.a;
+    cx.fillStyle=`rgba(${c[0]},${c[1]},${c[2]},${f.toFixed(3)})`;cx.beginPath();cx.arc(e.x,e.y,e.r,0,6.283);cx.fill();});}
+  requestAnimationFrame(frame);}
+if(!still)requestAnimationFrame(frame);
+}
+</script>
+</body>
+</html>
