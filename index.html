@@ -187,13 +187,13 @@ input[type=range]::-moz-range-thumb{width:22px;height:22px;border:0;border-radiu
 
 <main>
 <section class="hero pad" id="top" data-n="새별오름 · 제주">
-  <img class="bg" src="img/act3.jpg" alt="">
-  <video class="bg" id="hv" autoplay muted loop playsinline poster="img/act3.jpg" aria-hidden="true"><source src="media/hero.mp4" type="video/mp4"></video>
+  <img class="bg" src="img/hero_real.jpg" alt="">
+  <video class="bg" id="hv" autoplay muted loop playsinline poster="img/hero_real.jpg" aria-hidden="true"><source src="media/hero.mp4" type="video/mp4"></video>
   <p class="lab">2027 제주들불축제 전국 아이디어 공모 제안</p>
   <h1>불씨 잇기</h1>
   <div class="hrow">
     <p class="l">행사장의 불씨가 새별오름의 들불이 되고, 새 풀로 돋기까지.</p>
-    <a class="play" href="#film">영상 보기<br><span class="i" style="font-size:16px">80″</span></a>
+    <a class="play" href="#film">영상 보기<br><span class="i" style="font-size:16px">49″</span></a>
   </div>
 </section>
 
@@ -288,8 +288,8 @@ input[type=range]::-moz-range-thumb{width:22px;height:22px;border:0;border-radiu
 </section>
 
 <section class="sec pad film" id="film" data-n="영상" style="padding-top:0">
-  <div class="head"><h2>80초 시뮬레이션</h2><p>제안자가 직접 만든 3D 시뮬레이션입니다. 실제 연출과 규모는 협의로 조정합니다.</p></div>
-  <video id="fv" controls preload="metadata" playsinline poster="img/title.jpg"><source src="media/film.mp4" type="video/mp4"></video>
+  <div class="head"><h2>49초 연출 영상</h2><p>생성형 AI로 만든 실사풍 연출 예시입니다. 실제 연출과 규모는 협의로 조정합니다.</p></div>
+  <video id="fv" controls preload="metadata" playsinline poster="img/film_poster.jpg"><source src="media/film.mp4" type="video/mp4"></video>
   <div class="chap" id="chap"></div>
 </section>
 
@@ -313,7 +313,7 @@ let tone=0,tw=0,tier=1;
  document.body.style.setProperty("--grain",`url(${c.toDataURL()})`);}
 
 /* film chapters */
-const CH=[["처음",0],["1막 마른 촐",5],["불씨 마당",14],["2막 불씨",26],["3막 방애",40],["4막 새 촐",54]];
+const CH=[["처음",0],["1막 마른 촐",4.3],["2막 불씨",8.1],["불씨길",16.1],["3막 방애",21.4],["4막 새 촐",27.5],["새별",34.4]];
 $("#chap").innerHTML=CH.map(([n,t])=>`<button type="button" data-t="${t}">${n}<span class="i">${Math.floor(t/60)}:${String(t%60).padStart(2,"0")}</span></button>`).join("");
 $("#chap").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const v=$("#fv");v.currentTime=+b.dataset.t;v.play().catch(()=>{});});
 
